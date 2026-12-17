@@ -1,0 +1,27 @@
+name: Vehicle Speed SWC CI
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Compile C++ Code
+        run: |
+          g++ -std=c++17 -Iinclude src/vehicle_speed.cpp tests/test_vehicle_speed.cpp -o vehicle_speed_test
+
+      - name: Run Tests
+        run: |
+          ./vehicle_speed_test
