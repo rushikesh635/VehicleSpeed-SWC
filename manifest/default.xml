@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<manifest>
+    <remote name="github"
+            fetch="https://github.com/rushikesh635/" />
+
+    <default remote="github"
+             revision="main" />
+
+    <project name="VehicleSpeed-SWC.git"
+             path="VehicleSpeed-SWC"
+             revision="v1.1.0" />
+             
+</manifest>
